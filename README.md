@@ -51,7 +51,6 @@ The table below represents the analysis of historical codes successfully parsed 
 
 | Date | Target | Bonus Code | Transmission Time (ms) | Status | Source Tool |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| 2026-12-03 | stake.com | `stakecomnfllgi6ozivqtu` | 07:23:47.230 | 🔴 Claimed | Chrome Extension |
 | 2026-12-03 | stake.com | `stakecom1mqiucaxk3ub38` | 11:32:49.447 | 🔴 Claimed | Chrome Extension |
 | 2026-12-03 | stake.com | `mancandy997` | 16:09:04.397 | 🔴 Claimed | Chrome Extension |
 | 2026-12-03 | stake.com | `stakecomna9uvzi6naseoz` | 16:16:52.742 | 🔴 Claimed | Chrome Extension |
@@ -66,3 +65,4 @@ The table below represents the analysis of historical codes successfully parsed 
 | 2026-12-04 | stake.com | `kbkic5j3bxqq3` | 11:58:13.108 | 🔴 Claimed | Chrome Extension |
 | 2026-12-04 | stake.com | `stakecom5aeylt6fjhfq9i` | 15:02:50.405 | 🔴 Claimed | Chrome Extension |
 | 2026-12-04 | stake.com | `stakecomocngfezhnnuinu` | 16:14:48.696 | 🔴 Claimed | Chrome Extension |
+| 2026-12-04 | stake.com | `stakecomcyu45bzh2bonqm` | 19:47:49.991 | 🔴 Claimed | Chrome Extension |
