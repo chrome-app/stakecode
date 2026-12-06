@@ -51,7 +51,6 @@ The table below represents the analysis of historical codes successfully parsed 
 
 | Date | Target | Bonus Code | Transmission Time (ms) | Status | Source Tool |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| 2026-12-05 | stake.com | `enginegames4` | 13:11:03.368 | 🔴 Claimed | Chrome Extension |
 | 2026-12-05 | stake.com | `claimfast6` | 13:44:45.194 | 🔴 Claimed | Chrome Extension |
 | 2026-12-05 | stake.com | `freespins4` | 14:06:53.297 | 🔴 Claimed | Chrome Extension |
 | 2026-12-05 | stake.com | `400380drop` | 14:19:47.074 | 🔴 Claimed | Chrome Extension |
@@ -66,3 +65,4 @@ The table below represents the analysis of historical codes successfully parsed 
 | 2026-12-06 | stake.com | `stakepygvh2b3sm2ncygt` | 00:25:42.982 | 🔴 Claimed | Chrome Extension |
 | 2026-12-06 | stake.com | `stakecomfk1r9pg7sca22s` | 00:48:46.064 | 🔴 Claimed | Chrome Extension |
 | 2026-12-06 | stake.com | `stakecomgjzhtx2ei1bbht` | 05:24:50.814 | 🔴 Claimed | Chrome Extension |
+| 2026-12-06 | stake.com | `xcrq5msz` | 05:42:22.944 | 🔴 Claimed | Chrome Extension |
